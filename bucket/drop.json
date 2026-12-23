@@ -1,13 +1,13 @@
 {
-    "version": "0.15.1",
+    "version": "0.16.0",
     "description": "Peer-to-peer file transfer, end-to-end encrypted, with a code you can say aloud",
     "homepage": "https://drop.oloxx.dev",
     "license": "Apache-2.0",
     "notes": "Actualiza con `scoop update drop`, no con `drop update`: el binario es de Scoop.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Oloxx/drop/releases/download/v0.15.1/drop-v0.15.1-windows-x64.exe#/drop.exe",
-            "hash": "172af281e9d81ac15b8d092ac1a1b56478e8a64ae388aa8e945ecc726a85bff0"
+            "url": "https://github.com/Oloxx/drop/releases/download/v0.16.0/drop-v0.16.0-windows-x64.exe#/drop.exe",
+            "hash": "6518f1613bf333bad4ae38c170c99752e00e50f5485f35d728e6e5b46b41eecb"
         }
     },
     "bin": "drop.exe",
